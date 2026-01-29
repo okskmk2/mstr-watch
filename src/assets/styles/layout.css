@@ -1,0 +1,40 @@
+.gnblayout {
+  display: flex;
+  flex-direction: column;
+}
+
+.gnblayout header {
+  display: flex;
+  justify-content: space-between;
+  background-color: white;
+  padding: 1rem;
+}
+
+.gnblayout header nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.snblayout {
+  display: flex;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+.snblayout aside {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 8px;
+  padding: 1rem;
+  gap: 8px;
+  font-size: 15px;
+  width: 12rem;
+}
+
+.snblayout main {
+  background-color: white;
+  flex-grow: 1;
+  border-radius: 8px;
+  padding: 1rem;
+}

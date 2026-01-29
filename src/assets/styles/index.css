@@ -1,0 +1,11 @@
+@import url(./variables.css);
+@import url(./layout.css);
+
+html {
+    overflow-y: scroll;
+}
+
+body {
+  background-color: #f8f8f8;
+  margin: 0;
+}
